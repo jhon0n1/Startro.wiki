@@ -1,2 +1,2 @@
 Prototipos de Startro digitales
-![](https://i.picasion.com/pic91/3d3ff7b12f92cabec31db05053052f81.gif)
+![](https://i.picasion.com/pic91/909b6371a340279380a08121e4fc6540.gif)

@@ -1,2 +1,2 @@
 Prototipos de Startro digitales
-![](img/login.jpg)
+<img src="img/login.jpg" alt="My cool logo"/>
